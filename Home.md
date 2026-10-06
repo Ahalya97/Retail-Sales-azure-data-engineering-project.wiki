@@ -31,3 +31,8 @@ Tables:-Campaigns,Customer_segments,promotions,Customer_Campaign_Map
 
 3.Web API- User behavior data
 Tables:- Products,carts,users 
+
+**Control& Monitoring layer:-**
+* Azure SQL Database
+* control_watermark Table(Incremental load)
+* audit_log_table(pipeline tracking)

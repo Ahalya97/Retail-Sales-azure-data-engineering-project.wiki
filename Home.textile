@@ -1,0 +1,7 @@
+# Azure Data Engineering End-To-End Project based on Medallion Architecture
+
+## Project Explanation:-
+
+I was working for a retail company like a supermarket chain with multiple stores.
+
+

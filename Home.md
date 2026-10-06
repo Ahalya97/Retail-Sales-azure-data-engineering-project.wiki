@@ -7,8 +7,8 @@ I was working for a retail company like a supermarket chain with multiple stores
 
 We have multiple supermarket stores.
 Each stores generates:
-   Sales data-->Stored in SQL Server
-   Marketing data --> Stored in MySQL
+   Sales data-->Stored in SQL Server,
+   Marketing data --> Stored in MySQL,
    Customer behavior -->Coming from Web API
 
 ***Step2:- Problem statement***
@@ -21,3 +21,13 @@ No real-time insights
 
 ***Step3:- Solution Overview***
 I have build a centralized data platform on Azure
+
+**Source Systems:-**
+1.SQL Server(On-Prem)-Sales data
+Tables:- Categories,products,customers,stores,Sales_Transactions
+
+2.MySQL(On-Prem)-Marketing data
+Tables:-Campaigns,Customer_segments,promotions,Customer_Campaign_Map
+
+3.Web API- User behavior data
+Tables:- Products,carts,users 

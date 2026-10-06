@@ -33,6 +33,16 @@ Tables:-Campaigns,Customer_segments,promotions,Customer_Campaign_Map
 Tables:- Products,carts,users 
 
 **Control& Monitoring layer:-**
- **  Azure SQL Database**
-          * control_watermark Table(Incremental load)
-          * audit_log_table(pipeline tracking)
+Azure SQL Database**
+control_watermark Table(Incremental load)
+audit_log_table(pipeline tracking)
+
+Stored_procedures
+
+sp_update_watermark
+sp_pipeline_audit_start
+
+Security:-
+Azure key vault
+Stores secrets(DB passwords,API keys)
+secure access from ADF & databricks

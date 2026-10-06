@@ -33,6 +33,6 @@ Tables:-Campaigns,Customer_segments,promotions,Customer_Campaign_Map
 Tables:- Products,carts,users 
 
 **Control& Monitoring layer:-**
-* Azure SQL Database
-* control_watermark Table(Incremental load)
-* audit_log_table(pipeline tracking)
+ **  Azure SQL Database**
+          * control_watermark Table(Incremental load)
+          * audit_log_table(pipeline tracking)

@@ -1,9 +1,9 @@
 #Azure Data Engineering End-To-End Project based on Medallion Architecture
 
-##*Project Explanation:-*
+**##*Project Explanation:-***
 I was working for a retail company like a supermarket chain with multiple stores.
 
-*Step1: Business Scenario*
+***Step1: Business Scenario***
 
 We have multiple supermarket stores.
 Each stores generates:
@@ -11,7 +11,7 @@ Each stores generates:
    Marketing data --> Stored in MySQL
    Customer behavior -->Coming from Web API
 
-*Step2:- Problem statement*
+***Step2:- Problem statement***
 Data is scattered everywhere. Company cannot make decisions easily.
 Problems:-
 Data is in different systems
@@ -19,5 +19,5 @@ No central place
 No reporting
 No real-time insights
 
-*Step3:- Solution Overview*
+***Step3:- Solution Overview***
 I have build a centralized data platform on Azure

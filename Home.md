@@ -49,3 +49,6 @@ secure access from ADF & databricks
 
 
 <img width="1047" height="606" alt="control_water" src="https://github.com/user-attachments/assets/d1fe7138-5dc6-4150-8d8e-7e5465240e81" />
+
+<img width="705" height="920" alt="image" src="https://github.com/user-attachments/assets/51f51600-3778-4461-beef-0e3f3fe25cfd" />
+

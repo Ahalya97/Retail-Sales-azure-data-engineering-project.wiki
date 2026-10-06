@@ -33,9 +33,9 @@ Tables:-Campaigns,Customer_segments,promotions,Customer_Campaign_Map
 Tables:- Products,carts,users 
 
 **Control& Monitoring layer:-**
-Azure SQL Database**
-control_watermark Table(Incremental load)
-audit_log_table(pipeline tracking)
+Azure SQL Database
+-control_watermark Table(Incremental load)
+-audit_log_table(pipeline tracking)
 
 Stored_procedures
 
@@ -46,3 +46,6 @@ Security:-
 Azure key vault
 Stores secrets(DB passwords,API keys)
 secure access from ADF & databricks
+
+
+<img width="1047" height="606" alt="control_water" src="https://github.com/user-attachments/assets/d1fe7138-5dc6-4150-8d8e-7e5465240e81" />

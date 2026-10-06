@@ -1,7 +1,12 @@
-# Azure Data Engineering End-To-End Project based on Medallion Architecture
+#Azure Data Engineering End-To-End Project based on Medallion Architecture
 
-## Project Explanation:-
-
+##Project Explanation:-
 I was working for a retail company like a supermarket chain with multiple stores.
 
+Step1: Business Scenario
 
+We have multiple supermarket stores.
+Each stores generates:
+   Sales data-->Stored in SQL Server
+   Marketing data --> Stored in MySQL
+   Customer behavior -->Coming from Web API

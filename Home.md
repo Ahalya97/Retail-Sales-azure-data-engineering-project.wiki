@@ -52,3 +52,4 @@ secure access from ADF & databricks
 
 <img width="405" height="620" alt="image" src="https://github.com/user-attachments/assets/51f51600-3778-4461-beef-0e3f3fe25cfd" />
 
+<img width="1000" height="558" alt="image" src="https://github.com/user-attachments/assets/ac7c4311-0d50-4b9b-a5df-604afa50ac63" />
